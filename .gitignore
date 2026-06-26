@@ -1,0 +1,56 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# 环境变量 / 凭证（关键 - 含百家号 Cookie）
+.env
+.bjh_cookies.env
+*.env.local
+
+# Playwright 浏览器缓存
+/playwright/
+/playwright-report/
+/test-results/
+
+# 百家号登录 session（隐私）
+.baijiahao-session/
+
+# 编辑器截图 / 调试产物
+*.png
+!docs/**/*.png
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OpenClaw 内部产物（个人状态，不要开源）
+.openclaw/
+openclaw-workspace-state.json
+memory/
+skills/
+
+# OpenClaw 启动/灵魂/身份/用户文件（个人助理配置）
+AGENTS.md
+HEARTBEAT.md
+IDENTITY.md
+SOUL.md
+TOOLS.md
+USER.md
+
+# 调试脚本（一次性产物，与发布无关）
+check_status.mjs
+check_status2.mjs
+check_status3.mjs
+
+# 临时
+*.log
+*.tmp

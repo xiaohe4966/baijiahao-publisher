@@ -1,0 +1,31 @@
+{
+  "name": "baijiahao-publisher",
+  "version": "1.0.0",
+  "description": "百家号 (Baijiahao) 自动发布工具 - 基于 Playwright 的图文一键发布 CLI",
+  "type": "module",
+  "main": "publish.mjs",
+  "scripts": {
+    "publish": "node publish.mjs --title \"$TITLE\" --file \"$FILE\"",
+    "draft": "node publish.mjs --title \"$TITLE\" --file \"$FILE\" --draft",
+    "preview": "node publish.mjs --title \"$TITLE\" --file \"$FILE\" --preview-only",
+    "generate": "node baijiahao-publisher.js generate",
+    "batch": "node baijiahao-publisher.js publish --count 3"
+  },
+  "keywords": [
+    "baijiahao",
+    "baijia",
+    "publish",
+    "automation",
+    "playwright",
+    "baidu",
+    "blog"
+  ],
+  "author": "xiaohe4966",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "playwright": "^1.40.0"
+  }
+}
